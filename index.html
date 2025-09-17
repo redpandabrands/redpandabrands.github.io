@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Red Panda Brands — Official Site</title>
+  <meta name="description" content="Official website for Red Panda Brands. Contact red.panda.brands@gmail.com." />
+  <style>
+    :root{--bg:#0b0c10;--card:#121318;--text:#e9eef3;--muted:#a9b4c0;--accent:#66fcf1;}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:linear-gradient(180deg,#0b0c10,#111420);color:var(--text)}
+    header{position:sticky;top:0;backdrop-filter:saturate(1.2) blur(8px);background:#0b0c10cc;border-bottom:1px solid #202533;z-index:10}
+    nav{max-width:960px;margin:auto;display:flex;align-items:center;gap:16px;padding:12px 16px}
+    nav a.brand{font-weight:700;letter-spacing:.2px;color:var(--text);text-decoration:none}
+    nav .spacer{flex:1} nav a.link{color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:8px}
+    nav a.link:hover{background:#1a1f2b;color:var(--text)}
+    .wrap{max-width:960px;margin:0 auto;padding:28px 16px}
+    .hero{padding:56px 0 28px;display:grid;gap:12px}
+    .hero h1{font-size:clamp(28px,4vw,44px);margin:0}
+    .hero p{color:var(--muted);margin:.25rem 0 0}
+    .card{background:var(--card);border:1px solid #202533;border-radius:16px;padding:20px;margin:18px 0;box-shadow:0 10px 30px #00000033}
+    h2{margin:0 0 12px}
+    a{color:var(--accent)}
+    footer{color:var(--muted);font-size:14px;padding:24px 0 48px}
+    .pill{display:inline-block;background:#172033;border:1px solid #22304a;color:#b8c7ff;padding:6px 10px;border-radius:999px;font-size:12px;margin-top:8px}
+    ul{margin:8px 0 0 18px}
+    .small{font-size:14px;color:var(--muted);line-height:1.6}
+    .grid{display:grid;gap:16px}
+    @media(min-width:800px){.grid{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="#top">Red Panda Brands</a>
+      <div class="spacer"></div>
+      <a class="link" href="#about">About</a>
+      <a class="link" href="#contact">Contact</a>
+      <a class="link" href="#privacy">Privacy</a>
+      <a class="link" href="#terms">Terms</a>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <h1>Official Website for Red Panda Brands</h1>
+      <p>We sell cool stuff on Amazon.</p>
+      <span class="pill">Support: <a href="mailto:red.panda.brands@gmail.com">red.panda.brands@gmail.com</a></span>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p class="small">
+        Red Panda Brands (“we”, “us”) is a small business that sells consumer products on Amazon.
+        This site provides basic company information and required policy pages for platform compliance.
+      </p>
+      <div class="grid">
+        <div class="card" style="margin:0">
+          <h3 style="margin:0 0 6px">Internal Use Disclosure</h3>
+          <p class="small">
+            Any integrations with Amazon systems are for <strong>internal business operations only</strong>.
+            We do not offer a public application and we do not request data from outside users.
+          </p>
+        </div>
+        <div class="card" style="margin:0">
+          <h3 style="margin:0 0 6px">Contact & Company Info</h3>
+          <p class="small">
+            Email: <a href="mailto:red.panda.brands@gmail.com">red.panda.brands@gmail.com</a><br/>
+            Mailing address available upon request.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p class="small">For support or questions, email <a href="mailto:red.panda.brands@gmail.com">red.panda.brands@gmail.com</a>.</p>
+    </section>
+
+    <section id="privacy" class="card">
+      <h2>Privacy Policy</h2>
+      <p class="small">
+        We do not collect personal information from the public via this website. If you email us,
+        we will process the information you provide (e.g., your email address and message) to respond
+        and maintain basic business records. Any data accessed through Amazon systems is used solely
+        for our own internal operations and is not shared or sold.
+      </p>
+      <ul class="small">
+        <li><strong>Data We Process:</strong> Emails you send us; operational data related to our own seller account.</li>
+        <li><strong>Retention:</strong> Kept only as long as needed for business or legal purposes.</li>
+        <li><strong>Security:</strong> We use reasonable safeguards to protect information.</li>
+        <li><strong>Your Rights:</strong> You may request access, correction, or deletion by emailing
+          <a href="mailto:red.panda.brands@gmail.com">red.panda.brands@gmail.com</a>.</li>
+      </ul>
+      <p class="small">Last updated: <span id="pp-date"></span></p>
+    </section>
+
+    <section id="terms" class="card">
+      <h2>Terms of Use</h2>
+      <p class="small">
+        This website is provided for informational purposes. By using it, you agree not to misuse the site or
+        attempt to interfere with its operation. The site is provided “as is” without warranties. To the extent
+        permitted by law, our liability is limited to amounts you paid us (if any) for services related to this site.
+        These terms are governed by the laws of our operating jurisdiction.
+      </p>
+      <ul class="small">
+        <li><strong>Acceptable Use:</strong> No scraping, reverse engineering, or abuse of rate limits.</li>
+        <li><strong>Support:</strong> <a href="mailto:red.panda.brands@gmail.com">red.panda.brands@gmail.com</a></li>
+        <li><strong>Changes:</strong> We may update these terms; changes will be posted here.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Data Deletion</h2>
+      <p class="small">
+        To request deletion of information you have provided directly to us (e.g., via email),
+        contact <a href="mailto:red.panda.brands@gmail.com">red.panda.brands@gmail.com</a>. We will confirm completion.
+      </p>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Red Panda Brands. All rights reserved.
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('pp-date').textContent = new Date().toISOString().slice(0,10);
+  </script>
+</body>
+</html>
